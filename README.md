@@ -100,7 +100,7 @@ I evaluate linear baselines (**Logistic Regression**) against two non-linear mod
   * This strong contrast explains why adding `Medium_Top` features improves predictive performance over the baseline model.
 
 ## 5. How to Run
-1. Download `Artworks.csv` from the official MoMA Collection dataset on GitHub.
-2. Update the file path in `moma_analysis_clean.R`.
-3. Install required R packages (`data.table`, `moments`, `pROC`, `ranger`) and run the script.
-4. Combine `train_data` and `test_data` (with `Medium_Top`) via `rbind()`, export as `moma_main_for_tableau.csv` using `fwrite()`, and open it in Tableau Public.
+1. Download `Artworks.csv` from the official MoMA Collection dataset on GitHub and place it in the same directory as `moma_analysis_clean.R`.
+2. Install required R packages (`data.table`, `moments`, `pROC`, `ranger`, `FNN`).
+3. Run `moma_analysis_clean.R` to reproduce the OLS, Logistic Regression, k-NN (`k = 25`), and Random Forest results.
+4. The script automatically exports the preprocessed dataset as `moma_main_for_tableau.csv` for Tableau Public visualization. 
